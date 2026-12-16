@@ -8,6 +8,8 @@ In PrestaShop 9 the built-in counter shows the characters *remaining* up to the
 technical limit (128 / 512), which says nothing about what Google actually displays.
 This module replaces that number with "used / recommended".
 
+![Meta Length Counter in the PrestaShop 9 back office: 40 / 60 and 151 / 160](screenshot.png)
+
 ## Features
 - Product, category, CMS and other pages that use the PS 9 length counter
 - PrestaShop **9.x** (not needed on 1.7, where the counter already works; PS 8 untested)
