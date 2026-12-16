@@ -14,6 +14,8 @@ This module replaces that number with "used / recommended".
 - Back office only: no overrides, no database tables, no front-office changes
 - Tooltip in English, German, French and Italian
 
+Project page: [English](https://www.anjasshop.ch/en/content/19-free-prestashop-module-meta-length-counter) · [Deutsch](https://www.anjasshop.ch/content/19-gratis-prestashop-modul-meta-zeichenzaehler) · [Français](https://www.anjasshop.ch/fr/content/19-module-prestashop-gratuit-compteur-meta) · [Italiano](https://www.anjasshop.ch/it/content/19-modulo-prestashop-gratuito-contatore-meta)
+
 ## Installation
 1. Download `metalengthcounter.zip` from [Releases](../../releases)
 2. Back office → Modules → Upload a module
